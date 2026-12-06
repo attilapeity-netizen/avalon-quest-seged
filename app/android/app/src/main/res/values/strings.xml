@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Avalon &amp; Quest Segéd</string>
+    <string name="title_activity_main">Avalon &amp; Quest Segéd</string>
+    <string name="package_name">hu.avalonquest.seged</string>
+    <string name="custom_url_scheme">hu.avalonquest.seged</string>
+</resources>

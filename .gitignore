@@ -1,0 +1,14 @@
+# Dependencies & builds
+node_modules/
+app/dist/
+app/android/app/build/
+app/android/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/app/src/main/assets/public/
+
+# Binaries & local PDFs
+*.apk
+*.pdf
+.DS_Store
+Thumbs.db
